@@ -1,0 +1,12 @@
+import { createClient } from '@supabase/supabase-js'
+import dotenv from 'dotenv'
+dotenv.config()
+
+const supabase = createClient(process.env.VITE_SUPABASE_URL, process.env.VITE_SUPABASE_ANON_KEY)
+async function test() {
+  const { data, error } = await supabase.from('users').select('*').limit(2)
+  console.log('users:', data, error)
+  const { data: o, error: oe } = await supabase.from('orders').select('*, users(*)').limit(2)
+  console.log('orders:', o, oe)
+}
+test()

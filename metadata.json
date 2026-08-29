@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Pro",
+  "description": "Full-stack eCommerce application with Supabase, Razorpay, and Admin Panel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
